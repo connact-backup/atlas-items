@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.atlasitems.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "atlasitems-refmap.json",
+  "client": [
+    "AbstractContainerScreenAccessor",
+    "AbstractContainerScreenMixin",
+    "EffectRenderingInventoryScreenMixin",
+    "GameRendererMixin",
+    "GuiGraphicsMixin",
+    "InventoryScreenMixin",
+    "KeyboardHandlerMixin",
+    "MouseHandlerMixin",
+    "SmithingTransformRecipeAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

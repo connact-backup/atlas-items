@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "atlasitems",
+  "version": "${version}",
+  "name": "Atlas Items",
+  "description": "An item catalog with tabs for installed modifications and crafting recipes.",
+  "authors": [
+    "Connact"
+  ],
+  "license": "GPL-3.0",
+  "icon": "assets/atlasitems/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.atlasitems.AtlasItemsClient"
+    ]
+  },
+  "mixins": [
+    "atlasitems.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": ">=0.92.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
