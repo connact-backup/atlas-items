@@ -42,7 +42,7 @@ In multiplayer (on a server or in a world opened via LAN), tools for Creative Mo
 |  ![](.github/assets/icons/icon_extra_trash.webp)   | Clearing inventory | ![](.github/assets/icons/icon_extra_morning.webp)  | Morning    |
 | ![](.github/assets/icons/icon_extra_weather.webp)  | A Change in the Weather      | ![](.github/assets/icons/icon_extra_evening.webp)  | Evening   |
 | ![](.github/assets/icons/icon_extra_gamemode.webp) | Change game mode |  ![](.github/assets/icons/icon_extra_night.webp)   | Night    |
-|   ![](.github/assets/icons/icon_extra_heal.webp)   | Treating a player    | ![](.github/assets/icons/icon_extra_midnight.webp) | Midnight |
+|   ![](.github/assets/icons/icon_extra_heal.webp)   | Heal a player    | ![](.github/assets/icons/icon_extra_midnight.webp) | Midnight |
 
 In the settings, you can enable or disable the features you need, as well as those you don’t plan to use.
 
